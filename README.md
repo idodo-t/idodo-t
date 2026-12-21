@@ -18,6 +18,15 @@ I am available for a six-month end-of-studies internship in AI, Machine Learning
 - [Linux Server Hardening](https://github.com/idodo-t/linux-server-hardening): I built a read-only audit for selected SSH settings and file permissions.
 - [Medical Appointment Booking API](https://github.com/idodo-t/medical-appointment-booking): I built a .NET 9 API with appointment conflict checks.
 
+## Environmental Data and AI Projects
+
+- **Large-Scale Wildfire Data Analysis** — Spatial and temporal analysis of wildfire records with Apache Spark and Apache Sedona, using spatial cross-validation to assess models without geographic leakage.
+- **Arctic Soil Mapping and Prediction** — Combining SoilGrids soil properties and ERA5 climate data to map and predict soil characteristics with GeoPandas, GDAL, raster processing, and XGBoost, including uncertainty maps.
+- **Real-Time Environmental Sensor Anomaly Detection** — Streaming sensor ingestion and anomaly monitoring with Apache Kafka and Spark Structured Streaming, supported by time-series analysis.
+- **Environmental Change Detection with Sentinel-2** — Deep learning workflows using PyTorch and U-Net/CNN models to identify and map environmental changes in satellite imagery.
+
+These projects bring together Big Data, geospatial processing, machine learning, deep learning, and environmental analysis.
+
 Visit [my portfolio](https://portfolio-react-bice-tau-78.vercel.app/) for interactive project details. I also work on [Fellah AI](https://github.com/idodo-t/fellah-ai), an agricultural WhatsApp assistant, and a small [MLOps tutorial](https://github.com/idodo-t/mlops-tp1-tutorial).
 
 ## Skills
