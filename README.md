@@ -29,6 +29,22 @@ These projects bring together Big Data, geospatial processing, machine learning,
 
 Visit [my portfolio](https://portfolio-react-bice-tau-78.vercel.app/) for interactive project details. I also work on [Fellah AI](https://github.com/idodo-t/fellah-ai), an agricultural WhatsApp assistant, and a small [MLOps tutorial](https://github.com/idodo-t/mlops-tp1-tutorial).
 
+## Robotics and Reinforcement Learning
+
+- **Go2 locomotion with PPO:** PPO policy in Isaac Lab or MuJoCo, velocity tracking, learning curves, and video demonstrations.
+- **Heterogeneous terrain adaptation:** Slopes, steps, slippery surfaces, domain randomization, curriculum learning, and fall-rate comparison.
+- **Teacher-student adaptation:** Full-knowledge teacher and sensor-history student for terrain estimation and adaptation.
+- **RL with classical control:** Residual RL correction for PID, LQR, or MPC, initially validated on an inverted pendulum before Go2.
+- **ROS 2 deployment:** ONNX policy export, C++ ROS 2 inference node, and validation in a second simulator.
+
+## Key Skills
+
+- **RL:** PPO, actor-critic, reward design
+- **Control:** PID, LQR, MPC, state-space methods
+- **Robotics:** Kinematics, dynamics, contacts
+- **Code:** Python, PyTorch, Linux, C++, ROS 2
+- **Research:** Scientific paper reading, reproducible comparison, technical writing; starting with *Rapid Motor Adaptation*
+
 ## Skills
 
 - **Generative AI:** LLMs, RAG, agentic AI, LangChain, Hugging Face, prompt engineering, and fine-tuning
