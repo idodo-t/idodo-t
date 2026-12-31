@@ -29,7 +29,7 @@ These projects bring together Big Data, geospatial processing, machine learning,
 
 Visit [my portfolio](https://portfolio-react-bice-tau-78.vercel.app/) for interactive project details. I also work on [Fellah AI](https://github.com/idodo-t/fellah-ai), an agricultural WhatsApp assistant, and a small [MLOps tutorial](https://github.com/idodo-t/mlops-tp1-tutorial).
 
-## Robotics and Reinforcement Learning
+## Robotics and Reinforcement Learning Projects — Built by Me
 
 - **Go2 locomotion with PPO:** PPO policy in Isaac Lab or MuJoCo, velocity tracking, learning curves, and video demonstrations.
 - **Heterogeneous terrain adaptation:** Slopes, steps, slippery surfaces, domain randomization, curriculum learning, and fall-rate comparison.
@@ -37,7 +37,7 @@ Visit [my portfolio](https://portfolio-react-bice-tau-78.vercel.app/) for intera
 - **RL with classical control:** Residual RL correction for PID, LQR, or MPC, initially validated on an inverted pendulum before Go2.
 - **ROS 2 deployment:** ONNX policy export, C++ ROS 2 inference node, and validation in a second simulator.
 
-## Key Skills
+## Robotics and Reinforcement Learning Skills — Acquired by Me
 
 - **RL:** PPO, actor-critic, reward design
 - **Control:** PID, LQR, MPC, state-space methods
@@ -70,7 +70,7 @@ Based in Rabat, Morocco. I speak French, English, Hausa, Zarma, and Darija.
 - [LinkedIn](https://linkedin.com/in/idodo12)
 - [Portfolio](https://portfolio-react-bice-tau-78.vercel.app/)
 
-## Robotics and Reinforcement Learning Projects
+## Robotics and Reinforcement Learning Projects — Built by Me Projects
 
 - [Go2 locomotion with PPO](https://github.com/idodo-t/go2-ppo-mujoco): PPO, MuJoCo, velocity tracking, learning curves, and video-ready experiments.
 - [Heterogeneous terrain adaptation](https://github.com/idodo-t/heterogeneous-terrain-curriculum): slopes, steps, slippery surfaces, domain randomization, and curriculum learning.
