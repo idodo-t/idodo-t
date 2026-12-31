@@ -69,3 +69,19 @@ Based in Rabat, Morocco. I speak French, English, Hausa, Zarma, and Darija.
 - Email: [dodotahirouabdoulsalam2003@gmail.com](mailto:dodotahirouabdoulsalam2003@gmail.com)
 - [LinkedIn](https://linkedin.com/in/idodo12)
 - [Portfolio](https://portfolio-react-bice-tau-78.vercel.app/)
+
+## Robotics and Reinforcement Learning Projects
+
+- [Go2 locomotion with PPO](https://github.com/idodo-t/go2-ppo-mujoco): PPO, MuJoCo, velocity tracking, learning curves, and video-ready experiments.
+- [Heterogeneous terrain adaptation](https://github.com/idodo-t/heterogeneous-terrain-curriculum): slopes, steps, slippery surfaces, domain randomization, and curriculum learning.
+- [Teacher-student adaptation](https://github.com/idodo-t/teacher-student-robot-adaptation): privileged terrain teacher and sensor-history student.
+- [RL residual control](https://github.com/idodo-t/rl-residual-control): residual RL correction for classical control, validated with an inverted-pendulum interface.
+- [ROS 2 ONNX deployment](https://github.com/idodo-t/ros2-onnx-policy-deployment): C++ ROS 2 policy-inference node and ONNX integration scaffold.
+
+### Robotics and RL Skills
+
+- **RL:** PPO, actor-critic, reward design
+- **Control:** PID, LQR, MPC, state-space methods
+- **Robotics:** kinematics, dynamics, contacts
+- **Code:** Python, PyTorch, Linux, C++, ROS 2
+- **Research:** scientific paper reading, reproducible comparison, technical writing; starting with *Rapid Motor Adaptation*
